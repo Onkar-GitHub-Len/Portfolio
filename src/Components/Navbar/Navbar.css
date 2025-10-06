@@ -1,0 +1,71 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px 160px;
+    padding: 15px 25px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s ease-in-out;
+}
+
+.navbar:hover {
+    box-shadow: 0 6px 30px rgba(0, 0, 0, 0.2);
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 50px;
+    font-size: 18px;
+    font-weight: 500;
+    color: #fff;
+    transition: color 0.3s ease;
+}
+
+.nav-menu li {
+    position: relative;
+    cursor: pointer;
+}
+
+.nav-menu li::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0%;
+    height: 2px;
+    background: linear-gradient(90deg, #DA7C25, #B923E1);
+    transition: width 0.3s ease-in-out;
+}
+
+.nav-menu li:hover::after {
+    width: 100%;
+}
+
+.nav-menu li:hover {
+    color: #DA7C25;
+}
+
+.nav-connect {
+    padding: 14px 36px;
+    border-radius: 50px;
+    background: linear-gradient(267deg, #DA7C25 0.36%, #B923E1 102.06%);
+    font-size: 20px;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    transition: all 0.4s ease;
+    box-shadow: 0 4px 15px rgba(218, 124, 37, 0.4);
+}
+
+.nav-connect:hover {
+    transform: scale(1.07);
+    box-shadow: 0 6px 25px rgba(185, 35, 225, 0.4);
+    filter: brightness(1.1);
+}
