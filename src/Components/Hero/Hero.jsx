@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { profile_img } from "../../assets";
+import { profile, profile_img, profilepng } from "../../assets";
 import "./Hero.css";
 
 const Hero = () => {
@@ -16,7 +16,7 @@ const Hero = () => {
 
   return (
     <div className="hero" id="hero">
-      <img src={profile_img} alt="" />
+      <img src={profilepng} alt="" />
       <h1 className="fade-in delay-1">
         <span
           className="greeting-wrapper"

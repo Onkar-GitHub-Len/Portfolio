@@ -17,8 +17,12 @@ import project_5 from "./project_5.svg";
 import project_6 from "./project_6.svg";
 import theme_pattern from "./theme_pattern.svg";
 import user_icon from "./user_icon.svg";
+import profile from "./profile.svg"
+import profilepng from "./profile.png"
 
 export {
+    profilepng,
+    profile,
     about_profile,
     arrow_icon,
     call_icon,

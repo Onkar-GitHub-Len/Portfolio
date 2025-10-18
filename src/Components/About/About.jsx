@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
-import { profile_img, theme_pattern } from "../../assets";
+import { profile_img, profilepng, theme_pattern } from "../../assets";
 import "./About.css";
 
 const About = () => {
@@ -54,7 +54,7 @@ const About = () => {
       <div className="about-section">
         {/* Left Side Image */}
         <div className="about-left">
-          <img src={profile_img} alt="profile" />
+          <img src={profilepng} alt="profile" />
         </div>
 
         {/* Right Side Content */}
